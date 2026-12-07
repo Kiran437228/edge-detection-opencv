@@ -49,8 +49,8 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-  ## Name: MIDHUN S 
-  ### Register No: 212224230158
+  ## Name: KIRAN KUMAR CS
+  ### Register No: 212224240076
 
 ---
 
@@ -69,7 +69,8 @@ plt.title('Original Image')
 plt.axis('off')
 ```
 ## OUTPUT:
-<img width="611" height="402" alt="image" src="https://github.com/user-attachments/assets/baf7c955-d3e6-466a-b27e-af2eecbb8741" />
+<img width="467" height="400" alt="image" src="https://github.com/user-attachments/assets/753a368c-9b5f-4d33-89f0-dda6badc012e" />
+
 
 
 ### Sobel Edge Detector:
@@ -82,7 +83,8 @@ plt.title('Sobel Edge Detection')
 plt.axis('off')
 ```
 ## OUTPUT:
-<img width="621" height="402" alt="image" src="https://github.com/user-attachments/assets/cc1f99f1-27c5-47ce-90f4-52a021f82214" />
+<img width="511" height="415" alt="image" src="https://github.com/user-attachments/assets/48587746-44e9-4ba3-8a33-0adf78d5e37e" />
+
 
 ### Laplacian Edge Detector:
 ```
@@ -92,7 +94,8 @@ plt.title('Laplacian Edge Detection')
 plt.axis('off')
 ```
 ## OUTPUT:
-<img width="632" height="397" alt="image" src="https://github.com/user-attachments/assets/12eb4245-ec57-4f47-a6fb-d4f6672f2e65" />
+<img width="521" height="403" alt="image" src="https://github.com/user-attachments/assets/3095799a-6a9d-460e-9c8b-496a2a2ac109" />
+
 
 
 ### Canny Edge Detector:
@@ -103,7 +106,8 @@ plt.title('Canny Edge Detection')
 plt.axis('off')  
 ```
 ## OUTPUT:
-<img width="617" height="400" alt="image" src="https://github.com/user-attachments/assets/1a320274-519f-407e-a213-18d9b3a66f59" />
+<img width="525" height="417" alt="image" src="https://github.com/user-attachments/assets/d738de45-1d5f-471c-a73d-74f2b08b6892" />
+
 
 ### Prewitt Edge Detector:
 ```
@@ -128,7 +132,8 @@ plt.title('Prewitt Edge Detection')
 plt.axis('off')
 ```
 ## OUTPUT:
-<img width="627" height="392" alt="image" src="https://github.com/user-attachments/assets/c53a0032-003c-4ba0-9374-473e0ca33aa4" />
+<img width="522" height="408" alt="image" src="https://github.com/user-attachments/assets/f9d04f84-ec0f-4ee4-a140-fe06024864af" />
+
 
 ## Result
 
